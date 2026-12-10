@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local environment variables
+.env
+.env.local
+*.env
+
+# Local data and generated media
+database.json
+stock_portfolios.json
+*.bak
+*.log
+cogs/Song_*.mp3
+cogs/tts_*.mp3
+
+# Local tools, experiments, and separate repository
+archive/
+ffmpeg-7.0.1-essentials_build/
+Yoru-s-arknight-skport-discord-bot/
+

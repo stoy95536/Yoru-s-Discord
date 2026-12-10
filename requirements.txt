@@ -1,0 +1,25 @@
+# Discord Bot Dependencies
+# Generated based on bot.py and its active cogs
+
+discord.py
+audioop-lts>=0.2.2
+PyNaCl==1.5.0
+
+# Music streaming & YouTube downloading
+yt-dlp
+yt-dlp-ejs>=0.8.0
+pytube==15.0.0
+requests==2.32.3
+beautifulsoup4==4.12.3
+
+# Text-to-Speech (TTS)
+gTTS==2.5.2
+edge-tts>=7.2.8
+python-dotenv
+google-genai
+
+# Helper libraries used in cogs
+tabulate
+matplotlib
+yfinance>=1.4.0
+
